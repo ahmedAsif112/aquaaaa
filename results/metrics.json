@@ -1,0 +1,23 @@
+{
+    "model": "K-Nearest Neighbors",
+    "best_parameters": {
+        "knn__metric": "manhattan",
+        "knn__n_neighbors": 7,
+        "knn__weights": "uniform"
+    },
+    "cross_validation_macro_f1": 0.6035361944021916,
+    "accuracy": 0.6295731707317073,
+    "precision": 0.5993110553087374,
+    "recall": 0.5753125,
+    "f1_score": 0.5695293955621086,
+    "confusion_matrix": [
+        [
+            329,
+            71
+        ],
+        [
+            172,
+            84
+        ]
+    ]
+}

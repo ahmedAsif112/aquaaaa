@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pkl
+*.joblib
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data / generated outputs (review before committing)
+dataset/*.csv
+*.png
+*.jpg
+*.jpeg
+
+# Secrets
+.env
+secrets.toml
